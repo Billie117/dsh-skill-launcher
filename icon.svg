@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="skillLauncherStar" x1="8" y1="5" x2="25" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B9BF8"/>
+      <stop offset="1" stop-color="#245BCB"/>
+    </linearGradient>
+  </defs>
+  <path d="M15.5 4.5c.9 6.1 2.3 7.5 8.4 8.4-6.1.9-7.5 2.3-8.4 8.4-.9-6.1-2.3-7.5-8.4-8.4 6.1-.9 7.5-2.3 8.4-8.4Z" fill="url(#skillLauncherStar)"/>
+  <path d="M26.5 19.5c.45 3.05 1.15 3.75 4.2 4.2-3.05.45-3.75 1.15-4.2 4.2-.45-3.05-1.15-3.75-4.2-4.2 3.05-.45 3.75-1.15 4.2-4.2Z" fill="#F0A136"/>
+  <path d="M7.5 25.5h10" fill="none" stroke="#245BCB" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+  <path d="M7.5 30h6" fill="none" stroke="#245BCB" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+</svg>

@@ -1,0 +1,3 @@
+- insert:
+    - id: "@billie117/dsh-skill-launcher:skills"
+      name: "@billie117/dsh-skill-launcher"

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skills launcher",
+    "description": "Adds a persistent Skills entry to the left sidebar. It opens a live, workspace-aware catalog of all available skills with each skill's name, description, and source; nothing is copied or cached as a separate list. Choosing a skill starts a new session in the current workspace and sends /<skill-name> as its first user message to invoke that skill directly."
+  }
+}
